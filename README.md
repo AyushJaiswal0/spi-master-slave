@@ -53,11 +53,16 @@ The objective of this project was to understand the complete SPI communication p
         │   └── spi_slave.v
         │
         ├── tb/
-        │   ├── tb_spi_waveform.v
+        │   ├── tb_spi.v
         │   └── tb_spi_selfcheck.v
         │
-        ├── waveform/
-        │   └── spi_transfer.png
+        ├── sim/
+        │   ├── waveform.png
+        │   └── selfcheck_waveform.png
+        │
+        ├── docs/
+        │   ├── architecture.png
+        │   └── fsm.png
         │
         ├── README.md
         └── LICENSE
