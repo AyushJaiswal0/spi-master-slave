@@ -94,4 +94,4 @@ endcase
 end
 end
 
-endmodule;
+endmodule
