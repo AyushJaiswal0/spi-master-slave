@@ -1,4 +1,12 @@
 # SPI Master-Slave Controller | RTL to ASIC Implementation
+<p align="center">
+  <img src="https://img.shields.io/badge/HDL-Verilog-blue">
+  <img src="https://img.shields.io/badge/RTL--to--ASIC-Complete-brightgreen">
+  <img src="https://img.shields.io/badge/OpenROAD-Physical%20Design-orange">
+  <img src="https://img.shields.io/badge/Yosys-Synthesis-red">
+  <img src="https://img.shields.io/badge/Simulation-ModelSim-purple">
+  <img src="https://img.shields.io/badge/License-MIT-green.svg">
+</p>
 
 A complete **ASIC implementation** of an **8-bit SPI (Serial Peripheral Interface) Master-Slave Controller** designed in **Verilog HDL**. This project demonstrates the complete digital ASIC design flow—from **RTL design and functional verification** to **logic synthesis, floorplanning, placement, clock tree synthesis (CTS), routing, static timing analysis (STA), and final layout generation** using an open-source ASIC toolchain.
 
